@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top 10 Anime — Prosmotr qo'shildi</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, rgb(238, 84, 238), purple);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .anime-section {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+
+    .toplar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      max-width: 1200px;
+      margin: 0 auto;
+      background-color: rgba(0,0,0,0.25);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .anime-card {
+      background-color: rgba(255,255,255,0.08);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      cursor: pointer;
+    }
+
+    .anime-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    }
+
+    .anime-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 12px;
+      flex: 1 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: #f3f3f3;
+      margin-bottom: 8px;
+    }
+
+    .rank {
+      display: inline-block;
+      background: rgba(0,0,0,0.25);
+      padding: 5px 8px;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+
+    .views {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      color: #ffd9ff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .views i { font-size: 1.05rem; }
+
+    .controls {
+      margin-top: 12px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    button.view-btn {
+      background-color: #ff00ff;
+      border: none;
+      padding: 8px 16px;
+      color: #fff;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    button.view-btn:hover { background-color: #ff55ff; }
+
+    @media (max-width: 600px) {
+      .anime-card img { height: 170px; }
+      h2 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <section class="anime-section">
+    <h2>Top 10 Animelar</h2>
+    <div class="toplar" id="toplar">
+      <!-- Kartalar JS orqali yaratiladi yoki hozircha HTMLda ham bo'lishi mumkin,
+           lekin biz bu yerda oddiy statik kartalarni qoldiramiz va JavaScript
+           ularga prosmotr qiymatlarini bog'laydi. -->
+      <div class="anime-card" data-index="0">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz66h28fXjxilp7vuLO_QCy8SKhqsBZKTcbQ&s" alt="Bleach">
+        <div class="card-body">
+          <div>
+            <h3>Bleach <span class="rank">1-orin</span></h3>
+            <p class="meta">Ichigo Kurusaki va Rukia Kuchiki.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXWa1jBSum8fF2iJpQFXpedonViUfzCaNehg&s" alt="Attack on Titan">
+        <div class="card-body">
+          <div>
+            <h3>Attack on Titan <span class="rank">2-orin</span></h3>
+            <p class="meta">Insoniyat titanlarga qarshi oxirgi urushda.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpNb19Dh9wj69-Z-QXywCo1rNVGXAKNCCphQ&s" alt="Jujutsu Kaisen">
+        <div class="card-body">
+          <div>
+            <h3>Jujutsu Kaisen <span class="rank">3-orin</span></h3>
+            <p class="meta">Yuji Itadori la’natlar dunyosiga kiradi.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="3">
+        <img src="https://m.media-amazon.com/images/I/91Os+dWdLdL._UF1000,1000_QL80_.jpg" alt="My Hero Academia">
+        <div class="card-body">
+          <div>
+            <h3>My Hero Academia <span class="rank">4-orin</span></h3>
+            <p class="meta">Deku va do'stlari bilan kurashishi.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="4">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-av5laLpu9WrNYHAOO11D7S0x_MBKL9WF4Q&s" alt="Naruto">
+        <div class="card-body">
+          <div>
+            <h3>Naruto <span class="rank">5-orin</span></h3>
+            <p class="meta">Naruto Hokage bo'lish orzusi sari intiladi.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="5">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj_sLNUkzCiWlBr4Srea0F4qW6787i30jpfQ&s" alt="One Piece">
+        <div class="card-body">
+          <div>
+            <h3>One Piece <span class="rank">6-orin</span></h3>
+            <p class="meta">Luffy va jamoasi dengiz sarguzashtida.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIDWvZCuYFNtdxqoYQpOBF-j7Hx8xHuBSyOA&s" alt="Tokyo Ghoul">
+        <div class="card-body">
+          <div>
+            <h3>Tokyo Ghoul <span class="rank">7-orin</span></h3>
+            <p class="meta">Kaneki ghoulga aylanganidan keyingi hayoti.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="7">
+        <img src="https://popular.com.sg/cdn/shop/files/download_9605c50d-0291-47aa-b9ef-1f1b75d1cf69.jpg?v=1756170643" alt="Blue Lock">
+        <div class="card-body">
+          <div>
+            <h3>Blue Lock <span class="rank">8-orin</span></h3>
+            <p class="meta">Yaponiyaning eng kuchli forvardi tanlanmoqda!</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="8">
+        <img src="https://i5.walmartimages.com/asr/08392e85-06c6-43a9-ad60-f184c08f32cc.a677eeb6f8c08275a99bd378b4c57471.jpeg" alt="Chainsaw Man">
+        <div class="card-body">
+          <div>
+            <h3>Chainsaw Man <span class="rank">9-orin</span></h3>
+            <p class="meta">Denji va uning zanjirli jin dunyosi.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="anime-card" data-index="9">
+        <img src="https://images.squarespace-cdn.com/content/v1/571abd61e3214001fb3b9966/a76e4b18-bd55-41f5-8587-9f1b0fb4423c/Spy+x+Family%3A+the+Official+Anime+Guide%E2%80%94Mission+Report%3A+220409-0625" alt="Spy x Family">
+        <div class="card-body">
+          <div>
+            <h3>Spy x Family <span class="rank">10-orin</span></h3>
+            <p class="meta">Bir oilaning sirli hayoti: josus, qotil va telepat.</p>
+          </div>
+          <div>
+            <div class="views"><i class='bx bxs-show'></i> <span class="views-count">0</span> ta prosmotr</div>
+            <div class="controls">
+              <button class="view-btn">Ko‘rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    (function(){
+      // Boshlang'ich prosmotr qiymatlari: 1-orin eng kop, 10-orin 1524
+      const initialViews = [
+        25000, // 1
+        20000, // 2
+        15000, // 3
+        12000, // 4
+        9000,  // 5
+        6000,  // 6
+        4000,  // 7
+        3000,  // 8
+        2000,  // 9
+        1524   // 10
+      ];
+
+      // Funksiya: sonni minglik ajratgich bilan formatlash
+      function formatNumber(n){
+        return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+      }
+
+      // Kartalarni olish
+      const cards = document.querySelectorAll('.anime-card');
+
+      cards.forEach(card => {
+        const idx = Number(card.dataset.index);
+        const viewsEl = card.querySelector('.views-count');
+        const btn = card.querySelector('.view-btn');
+
+        // localStorage kalit (har bir index uchun alohida)
+        const storageKey = 'anime_views_' + idx;
+        // Agar localStorage da qiymat bo'lsa olamiz, bo'lmasa initialViews dan olamiz
+        let current = Number(localStorage.getItem(storageKey));
+        if (!current || isNaN(current) || current <= 0) {
+          current = initialViews[idx] ?? 0;
+          // saqlab qo'yamiz (faqat birinchi marta)
+          localStorage.setItem(storageKey, current);
+        }
+
+        // Dastlab ko'rsatish
+        viewsEl.textContent = formatNumber(current);
+
+        // Tugmaga bosilganda +1 qo'shish va saqlash
+        btn.addEventListener('click', () => {
+          current = current + 1;
+          localStorage.setItem(storageKey, current);
+          viewsEl.textContent = formatNumber(current);
+        });
+
+        // Qo'shimcha: uzun bosilganda (2 soniya) +10 ga oshirish (ixtiyoriy)
+        let pressTimer = null;
+        btn.addEventListener('mousedown', () => {
+          pressTimer = setTimeout(() => {
+            current = current + 10;
+            localStorage.setItem(storageKey, current);
+            viewsEl.textContent = formatNumber(current);
+          }, 800); // 800ms ushlab tursa +10
+        });
+        ['mouseup','mouseleave'].forEach(evt => {
+          btn.addEventListener(evt, () => {
+            if (pressTimer) clearTimeout(pressTimer);
+            pressTimer = null;
+          });
+        });
+
+      });
+    })();
+  </script>
+</body>
+</html>

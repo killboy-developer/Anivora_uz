@@ -10,31 +10,146 @@
 <body>
   <div class="background"></div>
 
-
+  <!-- ===== Navigatsiya ===== -->
   <nav>
     <a href="home.html"><h1 class="logo">ANIVORA<span>.</span></h1></a>
-
     <div class="search-box">
       <input type="text" placeholder="Anime qidiring...">
     </div>
-
     <div class="qoshimchalar">
-      <a href="#">Yillar</a>
-      <a href="#">Top 10</a>
+      <a id="yillarBtn">Yillar</a>
+      <a href="tops.html">Top 10</a>
       <a href="#">Drammalar</a>
       <a href="#" class="orange">UZ</a>
       <a href="#">|</a>
       <a href="#" class="orange">RU</a>
     </div>
-    
     <button class="login-btn">Kirish</button>
   </nav>
 
+  <!-- ===== Reklama matni ===== -->
   <div class="Reklama">
     Anivoraga hush kelibsiz! Bu saytdagi barcha animelar Anibla.uz'dan olingan,
     ammo biz ham o‘z tarjimalarimizni taqdim etishga harakat qilayapmiz 🎬
-    <h1>Anime korish uchun ANIVORANI ezing.</h1>
+    <h1>Anime ko‘rish uchun ANIVORANI ezing.</h1>
   </div>
 
+  <!-- ===== Anime bo‘limi (sayfaning pastida) ===== -->
+  <section class="anime-section">
+    <h2>Yangi animelar</h2>
+    <div class="anime-container">
+      <div class="anime-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz66h28fXjxilp7vuLO_QCy8SKhqsBZKTcbQ&s" alt="Anime 1">
+        <h3>Bleach</h3>
+        <p>ichigo Kurasaki sarguzashtlari va Rukia Kuchiki</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXWa1jBSum8fF2iJpQFXpedonViUfzCaNehg&s" alt="Anime 2">
+        <h3>Attack on Titan</h3>
+        <p>Insoniyat titanlarga qarshi oxirgi urushda.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpNb19Dh9wj69-Z-QXywCo1rNVGXAKNCCphQ&s" alt="Anime 3">
+        <h3>Jujutsu Kaisen</h3>
+        <p>Yuji Itadori la’natlar dunyosiga kiradi.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://m.media-amazon.com/images/I/91Os+dWdLdL._UF1000,1000_QL80_.jpg" alt="Anime 4">
+        <h3>My Hero Academia</h3>
+        <p>Dekuning quvvat topish yo‘li va do‘stlari bilan kurash.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-av5laLpu9WrNYHAOO11D7S0x_MBKL9WF4Q&s" alt="Anime 5">
+        <h3>Naruto</h3>
+        <p>Naruto hokage bo‘lish orzusi sari intiladi.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj_sLNUkzCiWlBr4Srea0F4qW6787i30jpfQ&s" alt="Anime 6">
+        <h3>One Piece</h3>
+        <p>Luffy va jamoasi dengiz sarguzashtida.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIDWvZCuYFNtdxqoYQpOBF-j7Hx8xHuBSyOA&s" alt="Anime 7">
+        <h3>Tokyo Ghoul</h3>
+        <p>Kaneki ghoulga aylanganidan keyingi hayoti.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://popular.com.sg/cdn/shop/files/download_9605c50d-0291-47aa-b9ef-1f1b75d1cf69.jpg?v=1756170643" alt="Anime 8">
+        <h3>Kok zindon</h3>
+        <p>Yaponiyaning eng kuchli forvardi tanlanmoqda!</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://i5.walmartimages.com/asr/08392e85-06c6-43a9-ad60-f184c08f32cc.a677eeb6f8c08275a99bd378b4c57471.jpeg" alt="Anime 9">
+        <h3>Zanjir arra odam</h3>
+        <p>Denji va uning zanjirli jin dunyosi.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://images.squarespace-cdn.com/content/v1/571abd61e3214001fb3b9966/a76e4b18-bd55-41f5-8587-9f1b0fb4423c/Spy+x+Family%3A+the+Official+Anime+Guide%E2%80%94Mission+Report%3A+220409-0625" alt="Anime 10">
+        <h3>Spy x Family</h3>
+        <p>Bir oilaning sirli hayoti: josus, qotil va telepat.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/c/c3/OnePunchMan_manga_cover.png" alt="Anime 10">
+        <h3>Bir zarbali odam</h3>
+        <p>Bir oilaning sirli hayoti: josus, qotil va telepat.</p>
+        <button>Ko‘rish</button>
+      </div>
+      <div class="anime-card">
+        <img src="https://demonslayer-hinokami.sega.com/img/purchase/digital-deluxe.jpg" alt="Anime 10">
+        <h3>Demon Slayer</h3>
+        <p>Bir oilaning sirli hayoti: josus, qotil va telepat.</p>
+        <button>Ko‘rish</button>
+      </div>
+    </div>
+  </section>
+
+<div id="yillarModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Yillar (2000–2025)</h2>
+    <div id="yillarList"></div>
+  </div>
+</div>
+<script>
+  const modal = document.getElementById("yillarModal");
+  const btn = document.getElementById("yillarBtn");
+  const closeBtn = document.querySelector(".close");
+  const list = document.getElementById("yillarList");
+
+  // 2000-yildan 2025-yilgacha bo‘lgan yillarni avtomatik qo‘shish
+  for (let y = 2000; y <= 2025; y++) {
+    const a = document.createElement("a");
+    a.href = "#";
+    a.textContent = y + " yil";
+    list.appendChild(a);
+  }
+
+  // Modalni ochish
+  btn.onclick = function() {
+    modal.style.display = "flex";
+  }
+
+  // Modalni yopish
+  closeBtn.onclick = function() {
+    modal.style.display = "none";
+  }
+
+  // Tashqariga bosganda yopish
+  window.onclick = function(e) {
+    if (e.target == modal) {
+      modal.style.display = "none";
+    }
+  }
+</script>
 </body>
 </html>
